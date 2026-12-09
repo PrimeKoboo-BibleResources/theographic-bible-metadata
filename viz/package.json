@@ -1,0 +1,23 @@
+{
+  "name": "theographic-genealogy-viz",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 3D genealogy graph of Jesus (Matthew 1 / Luke 3) built from the Theographic MongoDB",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "build:js": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --outfile=public/assets/app.js",
+    "build": "yarn data && yarn build:js",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "3d-force-graph": "^1.80.3",
+    "three": "^0.187.0",
+    "three-spritetext": "^1.10.0"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "esbuild": "^0.28.2",
+    "mongodb": "^7.10.0"
+  }
+}
