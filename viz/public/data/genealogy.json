@@ -1,0 +1,2452 @@
+{
+ "generatedAt": "2026-12-09T09:24:16.532Z",
+ "center": "god_1324",
+ "colors": {
+  "Male": "#466fd5",
+  "Female": "#fa3200",
+  "matthew": "#2bb8e1",
+  "luke": "#f0405b",
+  "spouse": "#00b36b"
+ },
+ "gospels": [
+  {
+   "key": "matthew",
+   "label": "Matthew"
+  },
+  {
+   "key": "luke",
+   "label": "Luke"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "abraham_58",
+   "name": "Abraham",
+   "title": "Abraham",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 0,
+     "verse": "Matt.1.2",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 56,
+     "verse": "Luke.3.34",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "isaac_616",
+   "name": "Isaac",
+   "title": "Isaac",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 1,
+     "verse": "Matt.1.2",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 55,
+     "verse": "Luke.3.34",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "israel_682",
+   "name": "Israel",
+   "title": "Jacob (Israel)",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 2,
+     "verse": "Matt.1.2",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 54,
+     "verse": "Luke.3.34",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "pharez_2338",
+   "name": "Pharez",
+   "title": "Pharez",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 3,
+     "verse": "Matt.1.3",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 52,
+     "verse": "Luke.3.33",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "judah_1751",
+   "name": "Judah",
+   "title": "Judah (patriarch)",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 4,
+     "verse": "Matt.1.3",
+     "reason": "father-bridge",
+     "note": "father line of Pharez reaches israel_682"
+    },
+    "luke": {
+     "order": 53,
+     "verse": "Luke.3.33",
+     "reason": "father-bridge",
+     "note": "father line of Pharez reaches israel_682"
+    }
+   }
+  },
+  {
+   "id": "tamar_2821",
+   "name": "Tamar",
+   "title": "Tamar",
+   "gender": "Female",
+   "gospels": {
+    "matthew": {
+     "order": 5,
+     "verse": "Matt.1.3",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "hezron_1520",
+   "name": "Hezron",
+   "title": "Hezron",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 6,
+     "verse": "Matt.1.3",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 51,
+     "verse": "Luke.3.33",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "ram_2391",
+   "name": "Ram",
+   "title": "Ram",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 7,
+     "verse": "Matt.1.3",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 50,
+     "verse": "Luke.3.33",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "amminadab_228",
+   "name": "Amminadab",
+   "title": "Amminadab",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 8,
+     "verse": "Matt.1.4",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 49,
+     "verse": "Luke.3.33",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "nahshon_2144",
+   "name": "Nahshon",
+   "title": "Nahshon",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 9,
+     "verse": "Matt.1.4",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 48,
+     "verse": "Luke.3.32",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "salmon_2463",
+   "name": "Salmon",
+   "title": "Salmon",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 10,
+     "verse": "Matt.1.4",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 47,
+     "verse": "Luke.3.32",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "boaz_519",
+   "name": "Boaz",
+   "title": "Boaz",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 11,
+     "verse": "Matt.1.5",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 46,
+     "verse": "Luke.3.32",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "rachab_2385",
+   "name": "Rachab",
+   "title": "Rachab",
+   "gender": "Female",
+   "gospels": {
+    "matthew": {
+     "order": 12,
+     "verse": "Matt.1.5",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "obed_2228",
+   "name": "Obed",
+   "title": "Obed",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 13,
+     "verse": "Matt.1.5",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 45,
+     "verse": "Luke.3.32",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "ruth_2450",
+   "name": "Ruth",
+   "title": "Ruth",
+   "gender": "Female",
+   "gospels": {
+    "matthew": {
+     "order": 14,
+     "verse": "Matt.1.5",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jesse_903",
+   "name": "Jesse",
+   "title": "Jesse",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 15,
+     "verse": "Matt.1.5",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 44,
+     "verse": "Luke.3.32",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "david_994",
+   "name": "David",
+   "title": "David",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 16,
+     "verse": "Matt.1.6",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 43,
+     "verse": "Luke.3.31",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "solomon_2762",
+   "name": "Solomon",
+   "title": "Solomon",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 17,
+     "verse": "Matt.1.6",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "bathsheba_416",
+   "name": "Bathsheba",
+   "title": "Bathsheba",
+   "gender": "Female",
+   "gospels": {
+    "matthew": {
+     "order": 18,
+     "verse": "Matt.1.6",
+     "reason": "wife-of",
+     "note": "partner of quarantined uriah_2898 tagged in Matt.1.6"
+    }
+   }
+  },
+  {
+   "id": "rehoboam_2412",
+   "name": "Rehoboam",
+   "title": "Rehoboam",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 19,
+     "verse": "Matt.1.7",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "abijah_38",
+   "name": "Abijah",
+   "title": "Abijah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 20,
+     "verse": "Matt.1.7",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "asa_318",
+   "name": "Asa",
+   "title": "Asa",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 21,
+     "verse": "Matt.1.7",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jehoshaphat_808",
+   "name": "Jehoshaphat",
+   "title": "Jehoshaphat",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 22,
+     "verse": "Matt.1.8",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jehoram_803",
+   "name": "Jehoram",
+   "title": "Jehoram",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 23,
+     "verse": "Matt.1.8",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "uzziah_375",
+   "name": "Uzziah",
+   "title": "Uzziah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 24,
+     "verse": "Matt.1.8",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "amaziah_214",
+   "name": "Amaziah",
+   "title": "Amaziah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 25,
+     "verse": "Matt.1.8",
+     "reason": "father-bridge",
+     "note": "father line of Uzziah reaches jehoram_803"
+    }
+   }
+  },
+  {
+   "id": "joash_1632",
+   "name": "Joash",
+   "title": "Joash",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 26,
+     "verse": "Matt.1.8",
+     "reason": "father-bridge",
+     "note": "father line of Uzziah reaches jehoram_803"
+    }
+   }
+  },
+  {
+   "id": "ahaziah_121",
+   "name": "Ahaziah",
+   "title": "Ahaziah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 27,
+     "verse": "Matt.1.8",
+     "reason": "father-bridge",
+     "note": "father line of Uzziah reaches jehoram_803"
+    }
+   }
+  },
+  {
+   "id": "jotham_1735",
+   "name": "Jotham",
+   "title": "Jotham",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 28,
+     "verse": "Matt.1.9",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "ahaz_118",
+   "name": "Ahaz",
+   "title": "Ahaz",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 29,
+     "verse": "Matt.1.9",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "hezekiah_1512",
+   "name": "Hezekiah",
+   "title": "Hezekiah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 30,
+     "verse": "Matt.1.9",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "manasseh_1930",
+   "name": "Manasseh",
+   "title": "Manasseh (son of Hezekiah)",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 31,
+     "verse": "Matt.1.10",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "amon_236",
+   "name": "Amon",
+   "title": "Amon",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 32,
+     "verse": "Matt.1.10",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "josiah_1730",
+   "name": "Josiah",
+   "title": "Josiah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 33,
+     "verse": "Matt.1.10",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jehoiachin_791",
+   "name": "Jehoiachin",
+   "title": "Jehoiachin",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 34,
+     "verse": "Matt.1.11",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jehoiakim_1085",
+   "name": "Jehoiakim",
+   "title": "Jehoiakim",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 35,
+     "verse": "Matt.1.11",
+     "reason": "father-bridge",
+     "note": "father line of Jehoiachin reaches josiah_1730"
+    }
+   }
+  },
+  {
+   "id": "zerubbabel_3054",
+   "name": "Zerubbabel",
+   "title": "Zerubbabel",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 36,
+     "verse": "Matt.1.12",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "pedaiah_2293",
+   "name": "Pedaiah",
+   "title": "Pedaiah",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 37,
+     "verse": "Matt.1.12",
+     "reason": "father-bridge",
+     "note": "father line of Zerubbabel reaches jehoiachin_791"
+    }
+   }
+  },
+  {
+   "id": "abiud_56",
+   "name": "Abiud",
+   "title": "Abiud",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 38,
+     "verse": "Matt.1.13",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eliakim_1087",
+   "name": "Eliakim",
+   "title": "Eliakim",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 39,
+     "verse": "Matt.1.13",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "azor_559",
+   "name": "Azor",
+   "title": "Azor",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 40,
+     "verse": "Matt.1.13",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "sadoc_2454",
+   "name": "Sadoc",
+   "title": "Sadoc",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 41,
+     "verse": "Matt.1.14",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "achim_65",
+   "name": "Achim",
+   "title": "Achim",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 42,
+     "verse": "Matt.1.14",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eliud_1164",
+   "name": "Eliud",
+   "title": "Eliud",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 43,
+     "verse": "Matt.1.14",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eleazar_1069",
+   "name": "Eleazar",
+   "title": "Eleazar",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 44,
+     "verse": "Matt.1.15",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "matthan_1968",
+   "name": "Matthan",
+   "title": "Matthan",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 45,
+     "verse": "Matt.1.15",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jacob_683",
+   "name": "Jacob",
+   "title": "Jacob",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 46,
+     "verse": "Matt.1.15",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "joseph_1715",
+   "name": "Joseph",
+   "title": "Joseph (Mary's Husband)",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 47,
+     "verse": "Matt.1.16",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 0,
+     "verse": "Luke.3.23",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "mary_1938",
+   "name": "Mary",
+   "title": "Mary (Mother of Jesus)",
+   "gender": "Female",
+   "gospels": {
+    "matthew": {
+     "order": 48,
+     "verse": "Matt.1.16",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 3,
+     "verse": "Luke.3.23",
+     "reason": "mother-bridge",
+     "note": "data father of Mary (heli_1484) is in the set"
+    }
+   }
+  },
+  {
+   "id": "jesus_905",
+   "name": "Jesus",
+   "title": "Jesus Christ",
+   "gender": "Male",
+   "gospels": {
+    "matthew": {
+     "order": 49,
+     "verse": "Matt.1.16",
+     "reason": "tagged"
+    },
+    "luke": {
+     "order": 2,
+     "verse": "Luke.3.23",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "heli_1484",
+   "name": "Heli",
+   "title": "Heli",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 1,
+     "verse": "Luke.3.23",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "matthat_1969",
+   "name": "Matthat",
+   "title": "Matthat",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 4,
+     "verse": "Luke.3.24",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "levi_1821",
+   "name": "Levi",
+   "title": "Levi",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 5,
+     "verse": "Luke.3.24",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "melchi_1987",
+   "name": "Melchi",
+   "title": "Melchi",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 6,
+     "verse": "Luke.3.24",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "janna_724",
+   "name": "Janna",
+   "title": "Janna",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 7,
+     "verse": "Luke.3.24",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "joseph_1717",
+   "name": "Joseph",
+   "title": "Joseph",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 8,
+     "verse": "Luke.3.24",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "mattathias_1963",
+   "name": "Mattathias",
+   "title": "Mattathias",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 9,
+     "verse": "Luke.3.25",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "amos_239",
+   "name": "Amos",
+   "title": "Amos",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 10,
+     "verse": "Luke.3.25",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "naum_2160",
+   "name": "Naum",
+   "title": "Naum",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 11,
+     "verse": "Luke.3.25",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "esli_1221",
+   "name": "Esli",
+   "title": "Esli",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 12,
+     "verse": "Luke.3.25",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "nagge_2132",
+   "name": "Nagge",
+   "title": "Nagge",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 13,
+     "verse": "Luke.3.25",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "maath_1871",
+   "name": "Maath",
+   "title": "Maath",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 14,
+     "verse": "Luke.3.26",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "mattathias_1964",
+   "name": "Mattathias",
+   "title": "Mattathias",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 15,
+     "verse": "Luke.3.26",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "semei_2488",
+   "name": "Semei",
+   "title": "Semei",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 16,
+     "verse": "Luke.3.26",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "joseph_1718",
+   "name": "Joseph",
+   "title": "Joseph (son of Judah)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 17,
+     "verse": "Luke.3.26",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "juda_1749",
+   "name": "Juda",
+   "title": "Juda",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 18,
+     "verse": "Luke.3.26",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "joanna_1628",
+   "name": "Joanna",
+   "title": "Joanna",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 19,
+     "verse": "Luke.3.27",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "rhesa_2438",
+   "name": "Rhesa",
+   "title": "Rhesa",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 20,
+     "verse": "Luke.3.27",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "zorobabel_3106",
+   "name": "Zorobabel",
+   "title": "Zorobabel",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 21,
+     "verse": "Luke.3.27",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "salathiel_2457",
+   "name": "Salathiel",
+   "title": "Salathiel",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 22,
+     "verse": "Luke.3.27",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "neri_2185",
+   "name": "Neri",
+   "title": "Neri",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 23,
+     "verse": "Luke.3.27",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "melchi_1988",
+   "name": "Melchi",
+   "title": "Melchi",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 24,
+     "verse": "Luke.3.28",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "addi_81",
+   "name": "Addi",
+   "title": "Addi",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 25,
+     "verse": "Luke.3.28",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "cosam_957",
+   "name": "Cosam",
+   "title": "Cosam",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 26,
+     "verse": "Luke.3.28",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "elmodam_1175",
+   "name": "Elmodam",
+   "title": "Elmodam",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 27,
+     "verse": "Luke.3.28",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "er_1211",
+   "name": "Er",
+   "title": "Er",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 28,
+     "verse": "Luke.3.28",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jose_1709",
+   "name": "Jose",
+   "title": "Jose",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 29,
+     "verse": "Luke.3.29",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eliezer_1123",
+   "name": "Eliezer",
+   "title": "Eliezer",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 30,
+     "verse": "Luke.3.29",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jorim_1707",
+   "name": "Jorim",
+   "title": "Jorim",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 31,
+     "verse": "Luke.3.29",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "matthat_1970",
+   "name": "Matthat",
+   "title": "Matthat",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 32,
+     "verse": "Luke.3.29",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "levi_1822",
+   "name": "Levi",
+   "title": "Levi",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 33,
+     "verse": "Luke.3.29",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "simeon_2743",
+   "name": "Simeon",
+   "title": "Simeon",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 34,
+     "verse": "Luke.3.30",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "juda_1750",
+   "name": "Juda",
+   "title": "Juda",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 35,
+     "verse": "Luke.3.30",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "joseph_1719",
+   "name": "Joseph",
+   "title": "Joseph",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 36,
+     "verse": "Luke.3.30",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jonan_1690",
+   "name": "Jonan",
+   "title": "Jonan",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 37,
+     "verse": "Luke.3.30",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eliakim_1088",
+   "name": "Eliakim",
+   "title": "Eliakim",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 38,
+     "verse": "Luke.3.30",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "melea_1992",
+   "name": "Melea",
+   "title": "Melea",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 39,
+     "verse": "Luke.3.31",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "menan_1997",
+   "name": "Menan",
+   "title": "Menan",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 40,
+     "verse": "Luke.3.31",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "mattatha_1961",
+   "name": "Mattatha",
+   "title": "Mattatha",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 41,
+     "verse": "Luke.3.31",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "nathan_2152",
+   "name": "Nathan",
+   "title": "Nathan",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 42,
+     "verse": "Luke.3.31",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "terah_2841",
+   "name": "Terah",
+   "title": "Terah",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 57,
+     "verse": "Luke.3.34",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "nahor_2142",
+   "name": "Nahor",
+   "title": "Nahor (father of Terah)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 58,
+     "verse": "Luke.3.34",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "serug_2503",
+   "name": "Serug",
+   "title": "Serug",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 59,
+     "verse": "Luke.3.35",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "reu_2428",
+   "name": "Reu",
+   "title": "Reu",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 60,
+     "verse": "Luke.3.35",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "peleg_2308",
+   "name": "Peleg",
+   "title": "Peleg",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 61,
+     "verse": "Luke.3.35",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "eber_1030",
+   "name": "Eber",
+   "title": "Eber (Heber)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 62,
+     "verse": "Luke.3.35",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "salah_2455",
+   "name": "Salah",
+   "title": "Salah",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 63,
+     "verse": "Luke.3.35",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "cainan_535",
+   "name": "Cainan",
+   "title": "Cainan (son of Arphaxad)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 64,
+     "verse": "Luke.3.36",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "arphaxad_312",
+   "name": "Arphaxad",
+   "title": "Arphaxad",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 65,
+     "verse": "Luke.3.36",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "shem_2613",
+   "name": "Shem",
+   "title": "Shem",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 66,
+     "verse": "Luke.3.36",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "noah_2210",
+   "name": "Noah",
+   "title": "Noah",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 67,
+     "verse": "Luke.3.36",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "lamech_1809",
+   "name": "Lamech",
+   "title": "Lamech (father of Noah)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 68,
+     "verse": "Luke.3.36",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "methuselah_2042",
+   "name": "Methuselah",
+   "title": "Methuselah",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 69,
+     "verse": "Luke.3.37",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "enoch_1192",
+   "name": "Enoch",
+   "title": "Enoch (father of Methuselah)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 70,
+     "verse": "Luke.3.37",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "jared_730",
+   "name": "Jared",
+   "title": "Jared",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 71,
+     "verse": "Luke.3.37",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "mahalaleel_1885",
+   "name": "Mahalaleel",
+   "title": "Mahalaleel (line of Seth)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 72,
+     "verse": "Luke.3.37",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "cainan_534",
+   "name": "Cainan",
+   "title": "Cainan (antediluvian patriarch)",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 73,
+     "verse": "Luke.3.37",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "enos_1193",
+   "name": "Enos",
+   "title": "Enos",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 74,
+     "verse": "Luke.3.38",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "seth_2504",
+   "name": "Seth",
+   "title": "Seth",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 75,
+     "verse": "Luke.3.38",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "adam_78",
+   "name": "Adam",
+   "title": "Adam",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 76,
+     "verse": "Luke.3.38",
+     "reason": "tagged"
+    }
+   }
+  },
+  {
+   "id": "god_1324",
+   "name": "God",
+   "title": "God",
+   "gender": "Male",
+   "gospels": {
+    "luke": {
+     "order": 77,
+     "verse": "Luke.3.38",
+     "reason": "tagged"
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "source": "isaac_616",
+   "target": "abraham_58",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "israel_682",
+   "target": "isaac_616",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "pharez_2338",
+   "target": "judah_1751",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "pharez_2338",
+   "target": "tamar_2821",
+   "type": "MotherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "judah_1751",
+   "target": "tamar_2821",
+   "type": "SpouseIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "judah_1751",
+   "target": "israel_682",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "hezron_1520",
+   "target": "pharez_2338",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "ram_2391",
+   "target": "hezron_1520",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "amminadab_228",
+   "target": "ram_2391",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "nahshon_2144",
+   "target": "amminadab_228",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "salmon_2463",
+   "target": "nahshon_2144",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "boaz_519",
+   "target": "salmon_2463",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "boaz_519",
+   "target": "rachab_2385",
+   "type": "MotherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "salmon_2463",
+   "target": "rachab_2385",
+   "type": "SpouseIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "obed_2228",
+   "target": "boaz_519",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "obed_2228",
+   "target": "ruth_2450",
+   "type": "MotherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "boaz_519",
+   "target": "ruth_2450",
+   "type": "SpouseIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jesse_903",
+   "target": "obed_2228",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "david_994",
+   "target": "jesse_903",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "solomon_2762",
+   "target": "david_994",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "solomon_2762",
+   "target": "bathsheba_416",
+   "type": "MotherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "david_994",
+   "target": "bathsheba_416",
+   "type": "SpouseIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "rehoboam_2412",
+   "target": "solomon_2762",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "abijah_38",
+   "target": "rehoboam_2412",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "asa_318",
+   "target": "abijah_38",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jehoshaphat_808",
+   "target": "asa_318",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jehoram_803",
+   "target": "jehoshaphat_808",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "uzziah_375",
+   "target": "amaziah_214",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "amaziah_214",
+   "target": "joash_1632",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "joash_1632",
+   "target": "ahaziah_121",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "ahaziah_121",
+   "target": "jehoram_803",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jotham_1735",
+   "target": "uzziah_375",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "ahaz_118",
+   "target": "jotham_1735",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "hezekiah_1512",
+   "target": "ahaz_118",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "manasseh_1930",
+   "target": "hezekiah_1512",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "amon_236",
+   "target": "manasseh_1930",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "josiah_1730",
+   "target": "amon_236",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jehoiachin_791",
+   "target": "jehoiakim_1085",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jehoiakim_1085",
+   "target": "josiah_1730",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "zerubbabel_3054",
+   "target": "pedaiah_2293",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "pedaiah_2293",
+   "target": "jehoiachin_791",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "abiud_56",
+   "target": "zerubbabel_3054",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "eliakim_1087",
+   "target": "abiud_56",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "azor_559",
+   "target": "eliakim_1087",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "sadoc_2454",
+   "target": "azor_559",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "achim_65",
+   "target": "sadoc_2454",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "eliud_1164",
+   "target": "achim_65",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "eleazar_1069",
+   "target": "eliud_1164",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "matthan_1968",
+   "target": "eleazar_1069",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jacob_683",
+   "target": "matthan_1968",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "joseph_1715",
+   "target": "jacob_683",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jesus_905",
+   "target": "joseph_1715",
+   "type": "FatherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "jesus_905",
+   "target": "mary_1938",
+   "type": "MotherIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "joseph_1715",
+   "target": "mary_1938",
+   "type": "SpouseIs",
+   "gospel": "matthew"
+  },
+  {
+   "source": "heli_1484",
+   "target": "matthat_1969",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jesus_905",
+   "target": "joseph_1715",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jesus_905",
+   "target": "mary_1938",
+   "type": "MotherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "joseph_1715",
+   "target": "mary_1938",
+   "type": "SpouseIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "mary_1938",
+   "target": "heli_1484",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "matthat_1969",
+   "target": "levi_1821",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "levi_1821",
+   "target": "melchi_1987",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "melchi_1987",
+   "target": "janna_724",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "janna_724",
+   "target": "joseph_1717",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "joseph_1717",
+   "target": "mattathias_1963",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "mattathias_1963",
+   "target": "amos_239",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "amos_239",
+   "target": "naum_2160",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "naum_2160",
+   "target": "esli_1221",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "esli_1221",
+   "target": "nagge_2132",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "nagge_2132",
+   "target": "maath_1871",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "maath_1871",
+   "target": "mattathias_1964",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "mattathias_1964",
+   "target": "semei_2488",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "semei_2488",
+   "target": "joseph_1718",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "joseph_1718",
+   "target": "juda_1749",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "juda_1749",
+   "target": "joanna_1628",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "joanna_1628",
+   "target": "rhesa_2438",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "rhesa_2438",
+   "target": "zorobabel_3106",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "zorobabel_3106",
+   "target": "salathiel_2457",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "salathiel_2457",
+   "target": "neri_2185",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "neri_2185",
+   "target": "melchi_1988",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "melchi_1988",
+   "target": "addi_81",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "addi_81",
+   "target": "cosam_957",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "cosam_957",
+   "target": "elmodam_1175",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "elmodam_1175",
+   "target": "er_1211",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "er_1211",
+   "target": "jose_1709",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jose_1709",
+   "target": "eliezer_1123",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "eliezer_1123",
+   "target": "jorim_1707",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jorim_1707",
+   "target": "matthat_1970",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "matthat_1970",
+   "target": "levi_1822",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "levi_1822",
+   "target": "simeon_2743",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "simeon_2743",
+   "target": "juda_1750",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "juda_1750",
+   "target": "joseph_1719",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "joseph_1719",
+   "target": "jonan_1690",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jonan_1690",
+   "target": "eliakim_1088",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "eliakim_1088",
+   "target": "melea_1992",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "melea_1992",
+   "target": "menan_1997",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "menan_1997",
+   "target": "mattatha_1961",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "mattatha_1961",
+   "target": "nathan_2152",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "nathan_2152",
+   "target": "david_994",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "david_994",
+   "target": "jesse_903",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jesse_903",
+   "target": "obed_2228",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "obed_2228",
+   "target": "boaz_519",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "boaz_519",
+   "target": "salmon_2463",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "salmon_2463",
+   "target": "nahshon_2144",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "nahshon_2144",
+   "target": "amminadab_228",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "amminadab_228",
+   "target": "ram_2391",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "ram_2391",
+   "target": "hezron_1520",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "hezron_1520",
+   "target": "pharez_2338",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "pharez_2338",
+   "target": "judah_1751",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "judah_1751",
+   "target": "israel_682",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "israel_682",
+   "target": "isaac_616",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "isaac_616",
+   "target": "abraham_58",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "abraham_58",
+   "target": "terah_2841",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "terah_2841",
+   "target": "nahor_2142",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "nahor_2142",
+   "target": "serug_2503",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "serug_2503",
+   "target": "reu_2428",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "reu_2428",
+   "target": "peleg_2308",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "peleg_2308",
+   "target": "eber_1030",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "eber_1030",
+   "target": "salah_2455",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "salah_2455",
+   "target": "cainan_535",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "cainan_535",
+   "target": "arphaxad_312",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "arphaxad_312",
+   "target": "shem_2613",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "shem_2613",
+   "target": "noah_2210",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "noah_2210",
+   "target": "lamech_1809",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "lamech_1809",
+   "target": "methuselah_2042",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "methuselah_2042",
+   "target": "enoch_1192",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "enoch_1192",
+   "target": "jared_730",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "jared_730",
+   "target": "mahalaleel_1885",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "mahalaleel_1885",
+   "target": "cainan_534",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "cainan_534",
+   "target": "enos_1193",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "enos_1193",
+   "target": "seth_2504",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "seth_2504",
+   "target": "adam_78",
+   "type": "FatherIs",
+   "gospel": "luke"
+  },
+  {
+   "source": "adam_78",
+   "target": "god_1324",
+   "type": "FatherIs",
+   "gospel": "luke"
+  }
+ ],
+ "report": {
+  "matthew": {
+   "range": "Matt.1.2-Matt.1.16",
+   "nodes": 50,
+   "edges": 54,
+   "quarantined": [
+    {
+     "id": "zerah_2984",
+     "name": "Zerah",
+     "title": "Zerah",
+     "verse": "Matt.1.3",
+     "memberOf": [
+      "Tribe of Judah"
+     ]
+    },
+    {
+     "id": "uriah_2898",
+     "name": "Uriah",
+     "title": "Uriah",
+     "verse": "Matt.1.6",
+     "memberOf": []
+    },
+    {
+     "id": "shealtiel_2456",
+     "name": "Shealtiel",
+     "title": "Shealtiel",
+     "verse": "Matt.1.12",
+     "memberOf": [
+      "Tribe of Judah"
+     ]
+    }
+   ],
+   "supplements": [
+    {
+     "id": "judah_1751",
+     "reason": "father-bridge",
+     "child": "pharez_2338",
+     "note": "father line of Pharez reaches israel_682"
+    },
+    {
+     "id": "bathsheba_416",
+     "reason": "wife-of",
+     "child": "solomon_2762",
+     "note": "partner of quarantined uriah_2898 tagged in Matt.1.6"
+    },
+    {
+     "id": "amaziah_214",
+     "reason": "father-bridge",
+     "child": "uzziah_375",
+     "note": "father line of Uzziah reaches jehoram_803"
+    },
+    {
+     "id": "joash_1632",
+     "reason": "father-bridge",
+     "child": "amaziah_214",
+     "note": "father line of Uzziah reaches jehoram_803"
+    },
+    {
+     "id": "ahaziah_121",
+     "reason": "father-bridge",
+     "child": "joash_1632",
+     "note": "father line of Uzziah reaches jehoram_803"
+    },
+    {
+     "id": "jehoiakim_1085",
+     "reason": "father-bridge",
+     "child": "jehoiachin_791",
+     "note": "father line of Jehoiachin reaches josiah_1730"
+    },
+    {
+     "id": "pedaiah_2293",
+     "reason": "father-bridge",
+     "child": "zerubbabel_3054",
+     "note": "father line of Zerubbabel reaches jehoiachin_791"
+    }
+   ]
+  },
+  "luke": {
+   "range": "Luke.3.23-Luke.3.38",
+   "nodes": 78,
+   "edges": 78,
+   "quarantined": [],
+   "supplements": [
+    {
+     "id": "mary_1938",
+     "reason": "mother-bridge",
+     "child": "jesus_905",
+     "note": "data father of Mary (heli_1484) is in the set"
+    },
+    {
+     "id": "judah_1751",
+     "reason": "father-bridge",
+     "child": "pharez_2338",
+     "note": "father line of Pharez reaches israel_682"
+    }
+   ]
+  }
+ }
+}

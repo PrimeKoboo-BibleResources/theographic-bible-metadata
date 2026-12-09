@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genealogy of Jesus — Matthew 1 / Luke 3</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="toolbar">
+    <h1 class="toolbar__title">Genealogy of Jesus</h1>
+    <fieldset class="switches" aria-label="表示する系図">
+      <label class="switch-bar" data-key="all">
+        <input type="checkbox" switch role="switch" name="all" checked>
+        <span>ALL</span>
+      </label>
+      <label class="switch-bar" data-key="matthew">
+        <input type="checkbox" switch role="switch" name="matthew" checked>
+        <span>Matthew</span>
+      </label>
+      <label class="switch-bar" data-key="luke">
+        <input type="checkbox" switch role="switch" name="luke" checked>
+        <span>Luke</span>
+      </label>
+    </fieldset>
+  </header>
+
+  <main id="graph" aria-label="Matthew 1:2-16 と Luke 3:23-38 の系図 3D グラフ"></main>
+
+  <aside class="legend" aria-label="凡例">
+    <ul>
+      <li><i class="dot" style="--c:#466fd5"></i>男性</li>
+      <li><i class="dot" style="--c:#fa3200"></i>女性</li>
+      <li><i class="dot dot--ring"></i>本文にタグ無し（データで補完）</li>
+      <li><i class="line" style="--c:#2bb8e1"></i>Matthew 親子（子 → 親）</li>
+      <li><i class="line" style="--c:#f0405b"></i>Luke 親子（子 → 親）</li>
+      <li><i class="line" style="--c:#00b36b"></i>SpouseIs（夫 → 妻）</li>
+    </ul>
+    <p class="legend__hint">ドラッグ: 回転（3軸） / ホイール: 拡大・縮小 / 右ドラッグ: 移動</p>
+  </aside>
+
+  <noscript>このグラフの表示には JavaScript が必要です。</noscript>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

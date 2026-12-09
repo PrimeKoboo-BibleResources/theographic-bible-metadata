@@ -1,0 +1,97 @@
+:root {
+  --bg: #0d1220;
+  --panel: rgb(20 27 45 / 0.85);
+  --fg: #e8ecf5;
+  --muted: #9aa5bd;
+  --on: #3b82f6;
+  --focus: #ffb020;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  overflow: hidden;
+}
+
+#graph { position: fixed; inset: 0; }
+
+.toolbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--panel);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgb(255 255 255 / 0.08);
+}
+
+.toolbar__title { margin: 0; font-size: 1rem; font-weight: 600; white-space: nowrap; }
+
+.switches {
+  display: flex;
+  flex: 1;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* horizontal bar switch: the whole bar is the label of a native switch checkbox */
+.switch-bar {
+  --c: var(--on);
+  flex: 1;
+  max-width: 16rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 2px solid var(--c);
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+.switch-bar[data-key="matthew"] { --c: #2bb8e1; }
+.switch-bar[data-key="luke"] { --c: #f0405b; }
+.switch-bar:has(:checked) { background: var(--c); color: #fff; }
+.switch-bar:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; }
+.switch-bar span { font-weight: 600; letter-spacing: 0.04em; }
+
+.switch-bar input[type="checkbox"] {
+  accent-color: #fff;
+  margin: 0;
+  cursor: pointer;
+}
+.switch-bar input:focus-visible { outline: none; } /* focus ring is drawn on the bar */
+
+.legend {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--panel);
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+.legend ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.3rem; }
+.legend li { display: flex; align-items: center; gap: 0.5rem; }
+.legend__hint { margin: 0.6rem 0 0; color: var(--muted); }
+.dot { width: 0.9rem; height: 0.9rem; border-radius: 3px; background: var(--c); }
+.dot--ring { background: transparent; border: 2px solid #ffd400; }
+.line { width: 1.4rem; height: 3px; background: var(--c); }
+
+/* node tooltip of 3d-force-graph */
+.scene-tooltip { font-size: 0.85rem; line-height: 1.4; }
+.scene-tooltip .tt { background: rgb(0 0 0 / 0.75); padding: 0.4rem 0.6rem; border-radius: 6px; }
+.scene-tooltip .tt small { color: var(--muted); }
